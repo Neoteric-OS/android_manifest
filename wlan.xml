@@ -1,5 +1,5 @@
 <manifest>
-    <project remote="clo-la" name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" revision="769a67eae592d0ff09c52d80c4eb80f3f547df13" upstream="refs/heads/wlan-aosp.lnx.16.0.r1-rel" />
+    <project remote="clo-la" name="platform/hardware/qcom/wlan" path="hardware/qcom/wlan" revision="5e1ef1cc9d608027684185e86f1b710fc379133c" upstream="refs/heads/wlan-aosp.lnx.16.0.r1-rel" />
     <project remote="clo-la" name="platform/system/qcom" path="vendor/qcom/opensource/softap" revision="af6c12786bd66fb2d4f205d223085b7179020692" upstream="refs/heads/wlan-service-mcc.lnx.1.0.r75-rel" />
     <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/fw-api" path="vendor/qcom/opensource/wlan/fw-api" revision="94dd04008819dedd91561848b20661a9ed6b8ee1" upstream="refs/heads/wlan-api.lnx.1.0.r263-rel" />
     <project remote="clo-la" name="platform/vendor/qcom-opensource/wlan/platform" path="vendor/qcom/opensource/wlan/platform" revision="2a3eaaee9851de11fbce570ce3b40b3b062d2327" upstream="refs/heads/wlan-platform.lnx.2.0.r8-rel" />
