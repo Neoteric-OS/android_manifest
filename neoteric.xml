@@ -115,6 +115,8 @@
   <project path="hardware/neoteric/interfaces" name="android_hardware_neoteric_interfaces" remote="neoteric" />
   <remove-project name="platform/hardware/nxp/nfc" />
   <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" remote="neoteric" />
+  <remove-project name="platform/hardware/qcom/bootctrl" />
+  <project path="hardware/qcom/bootctrl" name="android_hardware_qcom_bootctrl" remote="neoteric" />
   <remove-project name="platform/hardware/qcom/thermal" />
   <project path="vendor/qcom/opensource/thermal-hal" name="android_hardware_qcom_thermal" remote="neoteric" />
   <remove-project name="platform/hardware/qcom/wlan" />
@@ -192,6 +194,14 @@
   <project path="vendor/qcom/opensource/dataservices" name="android_vendor_qcom-opensource_dataservices" remote="neoteric" />
   <remove-project name="platform/vendor/qcom-opensource/power" />
   <project path="vendor/qcom/opensource/power" name="android_vendor_qcom-opensource_power" remote="neoteric" />
+  <remove-project name="platform/vendor/qcom-opensource/recovery-ext" />
+  <project path="vendor/qcom/opensource/recovery-ext" name="android_vendor_qcom_opensource_recovery-ext" remote="neoteric" />
+  <remove-project name="platform/system/qcom" />
+  <project path="vendor/qcom/opensource/softap" name="android_system_qcom" remote="neoteric" />
+  <remove-project name="platform/vendor/qcom-opensource/usb" />
+  <project path="vendor/qcom/opensource/usb" name="android_vendor_qcom-opensource_usb" remote="neoteric">
+    <linkfile src="vendor_product.mk" dest="vendor/qcom/defs/product-defs/vendor/usb_vendor_product.mk" />
+  </project>
   <remove-project name="platform/vendor/qcom-opensource/vibrator" />
   <project path="vendor/qcom/opensource/vibrator" name="android_vendor_qcom-opensource_vibrator" remote="neoteric" />
 </manifest>
